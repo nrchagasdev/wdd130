@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fale Conosco | Splash Rafting</title>
+
+    <link rel="stylesheet" href="estilos/rafting.css">
+
+</head>
+
+<body>
+
+    <header>
+        <img src="imagens/logo.webp" alt="Logo Splash Rafting">
+
+        <nav>
+            <a href="index.html">Página Inicial</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="passeios.html">Passeios</a>
+            <a href="contato.html">Fale Conosco</a>
+        </nav>
+    </header>
+
+    <main class="pagina-contato">
+
+        <h1>Fale Conosco</h1>
+
+        <section class="informacoes-contato">
+
+            <h2>Entre em contato com a Splash Rafting</h2>
+
+            <address>
+                <p><strong>Endereço:</strong> 123 Rua Principal do Rio, Foz do Iguaçu, Paraná</p>
+
+                <p><strong>Telefone:</strong>
+                    <a href="tel:+5545999999999">+55 45 99999-9999</a>
+                </p>
+
+                <p><strong>E-mail:</strong>
+                    <a href="mailto:contato@splashrafting.com.br">
+                        contato@splashrafting.com.br
+                    </a>
+                </p>
+            </address>
+
+        </section>
+
+        <section class="contato-principal">
+
+            <div class="mapa-contato">
+                <iframe
+                  src="https://maps.google.com/maps?q=Foz%20do%20Igua%C3%A7u%2C%20Paran%C3%A1&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                  title="Localização da Splash Rafting em Foz do Iguaçu" loading="lazy"
+                  allowfullscreen>
+                </iframe>
+            </div>
+
+            <form class="formulario-contato">
+
+                <div class="campo-formulario">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu e-mail"
+                      required>
+                </div>
+
+                <fieldset class="finalidade-mensagem">
+
+                    <legend>Propósito da mensagem:</legend>
+
+                    <label for="consulta">
+                        <input type="radio" id="consulta" name="finalidade" value="consulta-geral"
+                          required>
+                        Consulta Geral
+                    </label>
+
+                    <label for="reserva">
+                        <input type="radio" id="reserva" name="finalidade" value="pergunta-reserva">
+                        Pergunta sobre Reserva
+                    </label>
+
+                    <label for="sugestao">
+                        <input type="radio" id="sugestao" name="finalidade" value="sugestao-site">
+                        Sugestão de Site
+                    </label>
+
+                </fieldset>
+
+                <div class="campo-formulario">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5"
+                      placeholder="Digite sua mensagem aqui..." required></textarea>
+                </div>
+
+                <div class="campo-newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="sim">
+
+                    <label for="newsletter">
+                        Quero receber a newsletter mensal
+                    </label>
+                </div>
+
+                <button type="submit">Enviar Mensagem</button>
+
+            </form>
+
+        </section>
+
+        <section class="equipe-contato">
+
+            <h2>Estamos Aqui para Servi-lo</h2>
+
+            <div class="equipe-funcionarios">
+
+                <figure>
+                    <img src="imagens/João Silva.png" alt="Foto do responsável pelo atendimento">
+                    <figcaption>
+                        <strong>João Silva</strong>
+                        <span>Gerente de Atendimento</span>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="imagens/Maria Oliveira.png" alt="Foto da responsável pelas reservas">
+                    <figcaption>
+                        <strong>Maria Oliveira</strong>
+                        <span>Especialista em Reservas</span>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="imagens/Pedro Santos.png" alt="Foto do responsável pelos passeios">
+                    <figcaption>
+                        <strong>Pedro Santos</strong>
+                        <span>Instrutor de Rafting</span>
+                    </figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>&copy;2026 Splash Nicolas Chagas</p>
+
+        <nav class="redes-sociais">
+            <a href="#">
+                <img src="imagens/facebook-bw.svg" alt="Facebook">
+            </a>
+
+            <a href="#">
+                <img src="imagens/instagram-bw.svg" alt="Instagram">
+            </a>
+
+            <a href="#">
+                <img src="imagens/youtube-bw.svg" alt="YouTube">
+            </a>
+        </nav>
+
+    </footer>
+
+</body>
+
+</html>
