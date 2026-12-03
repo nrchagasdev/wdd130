@@ -271,7 +271,6 @@ footer nav.redes-sociais a:hover img {
     transform: scale(1.12);
 }
 
-
 /* ==========================================
    PÁGINA DE CONTATO - SPLASH RAFTING
    Regras isoladas para não alterar as demais páginas
@@ -279,23 +278,14 @@ footer nav.redes-sociais a:hover img {
 
 .pagina-contato {
     width: min(100% - 2rem, 1100px);
-    max-width: 1100px;
     margin: 0 auto;
     padding: 2rem 0;
-    background-color: #fff;
-    color: var(--cor-primaria);
 }
 
 .pagina-contato h1 {
     text-align: center;
     color: var(--cor-primaria);
     margin-bottom: 1.5rem;
-}
-
-.pagina-contato h2 {
-    text-align: center;
-    color: var(--cor-primaria);
-    margin-bottom: 1rem;
 }
 
 /* Informações da empresa */
@@ -355,14 +345,11 @@ footer nav.redes-sociais a:hover img {
 }
 
 .pagina-contato .campo-formulario label {
-    color: var(--cor-primaria);
     font-weight: 700;
 }
 
 .pagina-contato .campo-formulario input,
 .pagina-contato .campo-formulario textarea {
-    display: block;
-    width: 100%;
     padding: 0.75rem;
     border: 1px solid #777;
     border-radius: 5px;
@@ -435,7 +422,6 @@ footer nav.redes-sociais a:hover img {
 /* Botão de envio */
 
 .pagina-contato .formulario-contato button {
-    width: 100%;
     padding: 0.9rem 1rem;
     border: 0;
     border-radius: 5px;
@@ -445,7 +431,6 @@ footer nav.redes-sociais a:hover img {
     font-size: 1rem;
     font-weight: 700;
     cursor: pointer;
-    transition: background-color 0.3s ease;
 }
 
 .pagina-contato .formulario-contato button:hover,
@@ -490,10 +475,6 @@ footer nav.redes-sociais a:hover img {
     margin-top: 0.75rem;
 }
 
-.pagina-contato .equipe-funcionarios figcaption strong {
-    color: var(--cor-primaria);
-}
-
 .pagina-contato .equipe-funcionarios figcaption span {
     color: #444;
     font-size: 0.9rem;
@@ -502,10 +483,6 @@ footer nav.redes-sociais a:hover img {
 /* Layout para telas menores */
 
 @media screen and (max-width: 700px) {
-    .pagina-contato {
-        width: calc(100% - 2rem);
-    }
-
     .pagina-contato .contato-principal {
         grid-template-columns: 1fr;
     }
@@ -519,4 +496,3 @@ footer nav.redes-sociais a:hover img {
         grid-template-columns: 1fr;
     }
 }
-
